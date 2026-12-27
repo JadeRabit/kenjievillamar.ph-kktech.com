@@ -1,0 +1,738 @@
+{
+  "seo": {
+    "title": "Kenjie B. Villamar — Creative Web Developer",
+    "description": "Portfolio of Kenjie B. Villamar, Web Developer and BS Information Technology graduate. Modern, functional, and user-friendly digital experiences.",
+    "keywords": [
+      "kenjie",
+      "villamar",
+      "portfolio",
+      "web developer",
+      "react",
+      "nextjs",
+      "threejs"
+    ]
+  },
+  "profile": {
+    "name": "Kenjie B. Villamar",
+    "shortName": "Kenjie Villamar",
+    "initials": "KV",
+    "role": "Web Developer",
+    "roleLine": "Web Developer · BSIT Graduate",
+    "email": "kenjievillamar.pro@gmail.com",
+    "availability": "Open to opportunities",
+    "socials": [
+      {
+        "label": "GitHub",
+        "handle": "github.com/JadeRabit",
+        "url": "https://github.com/JadeRabit",
+        "icon": "github"
+      },
+      {
+        "label": "LinkedIn",
+        "handle": "linkedin.com/in/kenje-villamar",
+        "url": "https://www.linkedin.com/in/kenje-villamar/",
+        "icon": "linkedin"
+      }
+    ]
+  },
+  "navigation": [
+    {
+      "id": "about",
+      "label": "About"
+    },
+    {
+      "id": "skills",
+      "label": "Skills"
+    },
+    {
+      "id": "projects",
+      "label": "Work"
+    },
+    {
+      "id": "experience",
+      "label": "Journey"
+    },
+    {
+      "id": "services",
+      "label": "Services"
+    },
+    {
+      "id": "contact",
+      "label": "Contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Hi, I'm Kenjie",
+    "eyebrowRole": "Web Developer",
+    "headingLines": [
+      "Creative",
+      "Web",
+      "Developer"
+    ],
+    "description": "I design and build modern, functional, and user-friendly digital experiences — combining clean code with considered design so every interface feels effortless.",
+    "primaryCta": {
+      "label": "View selected work",
+      "href": "#projects"
+    },
+    "secondaryCta": {
+      "label": "Start a conversation",
+      "href": "#contact"
+    },
+    "resumeCta": {
+      "label": "Download Resume",
+      "href": "https://drive.google.com/drive/folders/1HollFyHcvoEgHI1H-zApJyJBZg2KziHj"
+    },
+    "stats": [
+      {
+        "value": "15+",
+        "label": "Projects built"
+      },
+      {
+        "value": "10+",
+        "label": "Technologies"
+      },
+      {
+        "value": "4",
+        "label": "Featured builds"
+      }
+    ],
+    "stack": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Three.js",
+      "Figma",
+      "Git"
+    ],
+    "frame": {
+      "status": "Live / WebGL",
+      "index": "01 — Interactive",
+      "hint": "Move cursor"
+    }
+  },
+  "about": {
+    "header": {
+      "index": "01",
+      "label": "About",
+      "title": "A developer with an eye for",
+      "accent": "detail.",
+      "description": "I'm Kenjie — a Web Developer and BS Information Technology graduate focused on building interfaces that are as thoughtful as they are functional."
+    },
+    "manifesto": {
+      "before": "I turn ideas into",
+      "accent": "interfaces",
+      "middle": "that feel",
+      "outline": "effortless.",
+      "paragraphs": [
+        "My approach sits at the intersection of engineering and design: clean architecture, deliberate interactions, and accessibility from the first line of code. I care about how things work — and how they feel to use.",
+        "Whether it's a management system, an online store, or a single landing page, I aim for work that is fast, clear, and genuinely useful."
+      ],
+      "footerNote": "Always learning, always building"
+    },
+    "card": {
+      "roleLine": "Web Developer · BSIT Graduate",
+      "badge": "Open to opportunities",
+      "facts": [
+        {
+          "label": "Degree",
+          "value": "BS in IT"
+        },
+        {
+          "label": "Focus",
+          "value": "Full Stack Developer"
+        }
+      ]
+    },
+    "focus": {
+      "label": "Focus",
+      "items": [
+        "Frontend Development",
+        "UI/UX Design",
+        "Interactive Experiences"
+      ]
+    },
+    "toolbox": {
+      "label": "Toolbox",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "Figma",
+        "Git"
+      ]
+    },
+    "currently": {
+      "label": "Currently",
+      "title": "Exploring interactive 3D experiences and refining design systems.",
+      "description": "Available for freelance projects and collaboration."
+    }
+  },
+  "skills": {
+    "header": {
+      "index": "02",
+      "label": "Toolkit",
+      "title": "The tools behind",
+      "accent": "the work.",
+      "description": "A practical toolkit built through real projects — from markup and styling to server-side logic and design."
+    },
+    "items": [
+      {
+        "name": "HTML",
+        "category": "Markup & Structure"
+      },
+      {
+        "name": "CSS",
+        "category": "Styling & Layout"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Logic & Interactivity"
+      },
+      {
+        "name": "PHP",
+        "category": "Server-Side Scripting"
+      },
+      {
+        "name": "Laravel",
+        "category": "PHP Framework"
+      },
+      {
+        "name": "React",
+        "category": "Frontend Library"
+      },
+      {
+        "name": "MySQL",
+        "category": "Database"
+      },
+      {
+        "name": "Git & GitHub",
+        "category": "Version Control"
+      },
+      {
+        "name": "Figma",
+        "category": "Design & Prototyping"
+      },
+      {
+        "name": "Tailwind CSS",
+        "category": "Utility-First CSS"
+      }
+    ],
+    "footerNote": "Comfortable across the stack — from database schemas to the last pixel.",
+    "extras": [
+      "Responsive Design",
+      "Accessibility",
+      "API Integration",
+      "Performance"
+    ]
+  },
+  "projects": {
+    "header": {
+      "index": "03",
+      "label": "Selected Work",
+      "title": "Projects with",
+      "accent": "purpose.",
+      "description": "A selection of systems and applications I've designed and built — from employment platforms to e-commerce and clinic management."
+    },
+    "items": [
+      {
+        "year": "2026",
+        "short": "Hudson Medical",
+        "title": "Hudson Medical LLc",
+        "description": "Web-based platform built with React for Hudson Medical LLC (based in Nevada), featuring a clean, responsive interface for managing services, workflows, and user interactions efficiently.",
+        "technologies": [
+          "Shopify",
+          "Liquid",
+          "HTML / CSS",
+          "JavaScript",
+          "Meta Pixel"
+        ],
+        "theme": "blue",
+        "image": "",
+        "liveUrl": "https://www.hudsonmedllc.com",
+        "linkLabel": "Visit live site",
+        "linkHref": "https://www.hudsonmedllc.com"
+      },
+      {
+        "year": "2024",
+        "short": "VetCare",
+        "title": "Veterinary Appointment System",
+        "description": "An online appointment booking system with pet information and records management for veterinary clinics.",
+        "technologies": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "SQL",
+          "New technology"
+        ],
+        "theme": "emerald",
+        "image": "",
+        "liveUrl": "",
+        "linkLabel": "Request case study",
+        "linkHref": "#contact"
+      },
+      {
+        "year": "2023",
+        "short": "MoranaStore",
+        "title": "MoranaStore E-Commerce",
+        "description": "An online shopping platform with product browsing and customer ordering features for a premium e-commerce experience.",
+        "technologies": [
+          "React",
+          "Node.js",
+          "MongoDB",
+          "Stripe"
+        ],
+        "theme": "violet",
+        "image": "",
+        "liveUrl": "",
+        "linkLabel": "Request case study",
+        "linkHref": "#contact"
+      },
+      {
+        "year": "2023",
+        "short": "LibraryOS",
+        "title": "Library Management System",
+        "description": "A Java-based application for book borrowing and library management with user authentication and tracking.",
+        "technologies": [
+          "Java",
+          "Spring Boot",
+          "Hibernate",
+          "MySQL"
+        ],
+        "theme": "cyan",
+        "image": "",
+        "liveUrl": "",
+        "linkLabel": "Request case study",
+        "linkHref": "#contact"
+      }
+    ],
+    "footerNote": "More experiments and repositories live on GitHub.",
+    "githubLabel": "Visit GitHub"
+  },
+  "experience": {
+    "header": {
+      "index": "04",
+      "label": "Journey",
+      "title": "A path built on",
+      "accent": "curiosity.",
+      "description": "From coursework and internships to client work — each step has been about learning by building."
+    },
+    "items": [
+      {
+        "period": "2024 — Present",
+        "role": "Freelance Web Developer",
+        "type": "Independent",
+        "description": "Building custom websites and web applications for clients across industries — focused on responsive design, clean front-end architecture, and modern tooling."
+      },
+      {
+        "period": "2023 — 2024",
+        "role": "Junior Developer",
+        "type": "Team",
+        "description": "Worked on a team developing enterprise web applications using React, TypeScript, and Node.js, with a focus on UI implementation and bug fixing."
+      },
+      {
+        "period": "2022 — 2023",
+        "role": "IT Intern",
+        "type": "Internship",
+        "description": "Supported the IT department with website maintenance, database management, and internal tool development using PHP and Laravel."
+      },
+      {
+        "period": "2020 — 2022",
+        "role": "BS Information Technology",
+        "type": "Education",
+        "description": "Graduated with a Bachelor of Science in Information Technology, focusing on web development, database design, and software engineering principles."
+      }
+    ]
+  },
+  "services": {
+    "header": {
+      "index": "05",
+      "label": "Services",
+      "title": "Everything it takes",
+      "accent": "to build and grow.",
+      "description": "From custom web applications and secure networks to design, campaigns, and ongoing support — practical expertise for every stage of your digital growth."
+    },
+    "items": [
+      {
+        "title": "Full Stack Web Development",
+        "description": "Custom web applications built with PHP, MySQL, and modern front-end practices — fast, secure, and built to scale.",
+        "icon": "code",
+        "deliverables": [
+          "Custom PHP & MySQL applications",
+          "Client portals & admin panels",
+          "E-commerce & POS systems",
+          "API design & integration"
+        ]
+      },
+      {
+        "title": "Network Design & Setup",
+        "description": "Scalable network infrastructure planning, deployment, and maintenance for campuses and corporate environments.",
+        "icon": "network",
+        "deliverables": [
+          "Campus & corporate LAN design",
+          "VLAN segmentation & access control",
+          "Structured cabling & hardware",
+          "Network monitoring & optimization"
+        ]
+      },
+      {
+        "title": "Security & WAF",
+        "description": "Defense-in-depth protection for your applications and infrastructure — firewalls, DDoS mitigation, and threat monitoring.",
+        "icon": "shield",
+        "deliverables": [
+          "Firewall configuration & hardening",
+          "WAF setup & rule tuning",
+          "DDoS mitigation planning",
+          "Security audits & logging"
+        ]
+      },
+      {
+        "title": "UI/UX Design",
+        "description": "Modern, user-focused interfaces that look great and convert — from wireframes to pixel-perfect implementation.",
+        "icon": "layout",
+        "deliverables": [
+          "Wireframes & prototypes",
+          "Responsive web design",
+          "Branding & design systems",
+          "Landing page design"
+        ]
+      },
+      {
+        "title": "Deployment & Hosting",
+        "description": "Reliable deployment and hosting management so your systems stay online, backed up, and up to date.",
+        "icon": "server",
+        "deliverables": [
+          "Cloud & VPS setup",
+          "SSL & domain management",
+          "CI/CD & automated backups",
+          "Performance tuning"
+        ]
+      },
+      {
+        "title": "IT Consultation & Support",
+        "description": "Strategic guidance and ongoing support for individuals and businesses looking to maximize their technology investments.",
+        "icon": "headset",
+        "deliverables": [
+          "Tech strategy & roadmaps",
+          "System troubleshooting",
+          "Maintenance & retainer plans",
+          "Training & documentation"
+        ]
+      },
+      {
+        "title": "Media Buying",
+        "description": "Strategic ad placement across Facebook, Instagram, Google, and TikTok — targeting the right audience and maximizing every peso of ad spend.",
+        "icon": "megaphone",
+        "deliverables": [
+          "Ad campaign strategy & setup",
+          "Audience targeting & retargeting",
+          "Budget & bid optimization",
+          "Performance reporting (ROAS)"
+        ]
+      },
+      {
+        "title": "Graphic Design",
+        "description": "Eye-catching visuals that make your brand stand out — social media creatives, ads, branding, and print-ready designs.",
+        "icon": "paintbrush",
+        "deliverables": [
+          "Social media creatives",
+          "Ad banners & landing visuals",
+          "Logo & brand identity",
+          "Print & promotional materials"
+        ]
+      },
+      {
+        "title": "SEO & Digital Marketing",
+        "description": "Get found on Google and grow organically — on-page SEO, technical audits, and content optimization that drive real traffic.",
+        "icon": "search",
+        "deliverables": [
+          "On-page & technical SEO",
+          "Keyword research & strategy",
+          "Content optimization",
+          "Google Analytics & Search Console"
+        ]
+      }
+    ],
+    "page": {
+      "header": {
+        "index": "Services",
+        "label": "Capabilities & pricing",
+        "title": "One partner for the",
+        "accent": "whole digital stack.",
+        "description": "From custom web applications and secure networks to design, campaigns, and ongoing support — everything your business needs to launch, run, and grow online."
+      },
+      "capabilitiesHeader": {
+        "index": "01",
+        "label": "My Services",
+        "title": "Nine disciplines,",
+        "accent": "one accountable partner.",
+        "description": "Whether you need a single landing page, a full system, or a long-term technology partner, every engagement is hands-on, documented, and built to last."
+      },
+      "pricingHeader": {
+        "index": "02",
+        "label": "Packages & Pricing",
+        "title": "Clear starting points,",
+        "accent": "no guesswork.",
+        "description": "Pick the package that fits where you are today. Every scope can be tailored — these ranges show what to expect before we even talk."
+      },
+      "pricingNote": "All prices are in Philippine pesos and reflect typical starting ranges. Final quotes depend on scope, features, content, and timeline.",
+      "cta": {
+        "label": "Next step",
+        "title": "Not sure which package fits?",
+        "accent": "Let's figure it out together.",
+        "description": "Tell me what you're building and where you're stuck. I'll recommend the right scope, timeline, and package — no pressure, no jargon.",
+        "primaryLabel": "Start a project",
+        "secondaryLabel": "Back to portfolio"
+      }
+    },
+    "pricingGroups": [
+      {
+        "title": "Website Packages",
+        "navLabel": "Websites",
+        "description": "Websites and online stores built for speed, clarity, and conversions — from a focused landing page to a full e-commerce build.",
+        "packages": [
+          {
+            "name": "Landing Page",
+            "description": "Simple landing page with about section, contact form, and basic SEO.",
+            "includes": [
+              "Responsive design",
+              "Contact form",
+              "Basic SEO"
+            ],
+            "priceMin": 4493,
+            "priceMax": 7702
+          },
+          {
+            "name": "5-Page Website",
+            "description": "Full 5-page website with multiple sections and pages.",
+            "includes": [
+              "5 custom pages",
+              "Image gallery",
+              "Contact section"
+            ],
+            "priceMin": 9627,
+            "priceMax": 18613
+          },
+          {
+            "name": "10+ Page Website",
+            "description": "Large website with multiple sections and pages.",
+            "includes": [
+              "10+ custom pages",
+              "Image galleries",
+              "Advanced SEO"
+            ],
+            "priceMin": 22464,
+            "priceMax": 28882
+          },
+          {
+            "name": "E-commerce Website",
+            "description": "Online store with product catalog and payment integration.",
+            "includes": [
+              "Product catalog",
+              "Payment gateway",
+              "Order management"
+            ],
+            "priceMin": 19255,
+            "priceMax": 38509
+          },
+          {
+            "name": "Website Redesign (5 Pages)",
+            "description": "Redesign existing website with 5 pages.",
+            "includes": [
+              "Modern design",
+              "Updated content",
+              "Mobile responsive"
+            ],
+            "priceMin": 9627,
+            "priceMax": 16046
+          },
+          {
+            "name": "Website Redesign (10+ Pages)",
+            "description": "Redesign existing website with 10+ pages.",
+            "includes": [
+              "Full redesign",
+              "New structure",
+              "SEO optimization"
+            ],
+            "priceMin": 19255,
+            "priceMax": 22464
+          }
+        ]
+      },
+      {
+        "title": "Media Buying Packages",
+        "navLabel": "Media Buying",
+        "description": "Paid campaigns planned and managed around your goals, your audience, and every peso of your budget.",
+        "packages": [
+          {
+            "name": "Media Campaign Setup",
+            "description": "Initial Facebook/Instagram campaign setup and targeting.",
+            "includes": [
+              "Campaign strategy",
+              "Audience targeting",
+              "Ad creatives"
+            ],
+            "priceMin": 4814,
+            "priceMax": 9627
+          },
+          {
+            "name": "Media Management (Monthly)",
+            "description": "Ongoing monthly management of ad campaigns.",
+            "includes": [
+              "Weekly optimization",
+              "Performance reporting",
+              "Budget management"
+            ],
+            "priceMin": 16046,
+            "priceMax": 32091
+          },
+          {
+            "name": "Social Media Creative Pack",
+            "description": "Social media graphics and video templates.",
+            "includes": [
+              "Post templates",
+              "Cover photos",
+              "Story templates"
+            ],
+            "priceMin": 1284,
+            "priceMax": 3145
+          },
+          {
+            "name": "Performance Retainer",
+            "description": "Premium ongoing performance marketing.",
+            "includes": [
+              "Monthly strategy",
+              "Advanced analytics",
+              "Dedicated account manager"
+            ],
+            "priceMin": 32091,
+            "priceMax": 57764
+          }
+        ]
+      },
+      {
+        "title": "Graphic Design Packages",
+        "navLabel": "Graphic Design",
+        "description": "Visuals that make your brand recognizable everywhere it shows up — on feeds, in ads, and in print.",
+        "packages": [
+          {
+            "name": "Social Media Creatives",
+            "description": "Social media post graphics and banner ads.",
+            "includes": [
+              "3 post designs",
+              "Banner ads",
+              "Logo integration"
+            ],
+            "priceMin": 1605,
+            "priceMax": 4814
+          },
+          {
+            "name": "Ad & Banner Design",
+            "description": "Facebook/Instagram ad banners and display ads.",
+            "includes": [
+              "Facebook ad sizes",
+              "Instagram ad sizes",
+              "Twitter ad sizes"
+            ],
+            "priceMin": 1605,
+            "priceMax": 4814
+          },
+          {
+            "name": "Logo & Brand Identity",
+            "description": "Complete logo design and brand assets.",
+            "includes": [
+              "Logo concepts",
+              "Color palette",
+              "Brand guidelines"
+            ],
+            "priceMin": 6354,
+            "priceMax": 12772
+          }
+        ]
+      },
+      {
+        "title": "SEO & Marketing Packages",
+        "navLabel": "SEO & Marketing",
+        "description": "Organic growth built on solid technical foundations, useful content, and decisions backed by real data.",
+        "packages": [
+          {
+            "name": "SEO Audit",
+            "description": "Comprehensive SEO technical and on-page audit.",
+            "includes": [
+              "Site speed analysis",
+              "Meta tag audit",
+              "Keyword opportunities"
+            ],
+            "priceMin": 4814,
+            "priceMax": 9627
+          },
+          {
+            "name": "SEO Optimization",
+            "description": "Monthly SEO optimization and link building.",
+            "includes": [
+              "On-page optimization",
+              "Monthly link building",
+              "Rank tracking"
+            ],
+            "priceMin": 9627,
+            "priceMax": 22464
+          },
+          {
+            "name": "Monthly SEO Growth",
+            "description": "Ongoing SEO growth and content marketing.",
+            "includes": [
+              "Content creation",
+              "Monthly reporting",
+              "Keyword tracking"
+            ],
+            "priceMin": 19255,
+            "priceMax": 38509
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "header": {
+      "index": "06",
+      "label": "Contact",
+      "title": "Have an idea?",
+      "accent": "Let's make it real.",
+      "description": "Tell me what you're building. I'm open to freelance projects, collaborations, and new opportunities."
+    },
+    "emailLabel": "Email",
+    "availability": {
+      "label": "Available for work",
+      "description": "Freelance projects, collaborations, and full-time opportunities."
+    },
+    "form": {
+      "title": "Send a message",
+      "submitLabel": "Send message",
+      "note": "Opens your email app — no data is stored",
+      "successTitle": "Your email draft is ready",
+      "successBody": "Your email app should have opened with the message filled in.",
+      "resetLabel": "Write another message",
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailFieldLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell me about your project, timeline, and goals..."
+    }
+  },
+  "footer": {
+    "blurb": "Web Developer building modern, functional, and user-friendly digital experiences.",
+    "menuLabel": "Menu",
+    "connectLabel": "Connect",
+    "bigWord": "KENJIE",
+    "credit": "Built with Next.js · Three.js",
+    "backToTopLabel": "Back to top"
+  }
+}
