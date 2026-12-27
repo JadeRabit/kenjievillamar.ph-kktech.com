@@ -42,3 +42,6 @@ next-env.d.ts
 
 # uploaded project images
 /data/uploads
+
+.vercel
+.env*
