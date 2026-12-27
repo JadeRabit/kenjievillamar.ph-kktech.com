@@ -34,3 +34,22 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Portfolio content & admin
+
+Portfolio content and uploaded project cover images are stored in **Supabase**:
+
+- `portfolio_content` table — one row (`id = 'main'`) holding the full JSON document
+- `project-images` Storage bucket — public read bucket for uploaded project cover images
+- `supabase/migrations/20261228000000_portfolio_content_and_images.sql` — table, bucket, and RLS setup
+
+Environment variables (in `.env.local` for local development and in the Vercel project for deployments):
+
+| Variable | Purpose |
+| --- | --- |
+| `ADMIN_PASSWORD` | Password for the `/admin` editor |
+| `AUTH_SECRET` | Secret used to sign the admin session cookie |
+| `SUPABASE_URL` | Supabase project URL |
+| `SUPABASE_SERVICE_ROLE_KEY` | Server-only key used by admin actions and storage uploads (never expose to the browser) |
+
+If the Supabase variables are missing, the app falls back to the local filesystem (`data/portfolio.json` and `data/uploads/projects`) so local development still works without a Supabase project.

@@ -1,7 +1,9 @@
 import { randomUUID } from "node:crypto";
 import { mkdir, readFile, readdir, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
+import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Portfolio } from "./portfolio-schema";
+import { getSupabaseAdmin, isSupabaseConfigured } from "./supabase";
 import {
   PROJECT_IMAGE_MAX_BYTES,
   PROJECT_IMAGE_SIZE_LABEL,
@@ -9,6 +11,7 @@ import {
 } from "./project-image-rules";
 
 const uploadsDirectory = path.join(process.cwd(), "data", "uploads", "projects");
+const storageBucket = "project-images";
 
 const imageKinds: Record<string, { ext: string; contentType: string }> = {
   "image/jpeg": { ext: "jpg", contentType: "image/jpeg" },
@@ -105,6 +108,27 @@ export async function saveProjectImage(
 
   const filename = `${randomUUID()}.${kind.ext}`;
 
+  if (isSupabaseConfigured()) {
+    const supabase = getSupabaseAdmin();
+    const { error } = await supabase.storage
+      .from(storageBucket)
+      .upload(filename, bytes, {
+        contentType: file.type,
+        cacheControl: "31536000",
+        upsert: false,
+      });
+
+    if (error) {
+      throw new Error(`Supabase Storage upload failed: ${error.message}`);
+    }
+
+    const { data } = supabase.storage
+      .from(storageBucket)
+      .getPublicUrl(filename);
+
+    return { ok: true, url: data.publicUrl };
+  }
+
   await mkdir(uploadsDirectory, { recursive: true });
   await writeFile(path.join(uploadsDirectory, filename), bytes);
 
@@ -136,19 +160,85 @@ export async function readProjectImage(
   }
 }
 
-/**
- * Remove uploaded project images that are no longer referenced by the saved
- * content. Runs after a successful save so replaced, removed, or discarded
- * uploads do not pile up on disk.
- */
-export async function cleanupUnusedProjectImages(
-  portfolio: Portfolio,
-): Promise<void> {
-  const referenced = new Set(
+function referencedFilenames(portfolio: Portfolio): Set<string> {
+  return new Set(
     portfolio.projects.items
       .map((item) => item.image.split("/").pop())
       .filter((name): name is string => Boolean(name)),
   );
+}
+
+async function listStoredImageNames(
+  supabase: SupabaseClient,
+): Promise<string[]> {
+  const names: string[] = [];
+  const pageSize = 100;
+
+  for (let offset = 0; ; offset += pageSize) {
+    const { data, error } = await supabase.storage
+      .from(storageBucket)
+      .list("", {
+        limit: pageSize,
+        offset,
+        sortBy: { column: "name", order: "asc" },
+      });
+
+    if (error) {
+      throw new Error(
+        `Could not list Supabase Storage objects: ${error.message}`,
+      );
+    }
+
+    const page = data ?? [];
+
+    for (const entry of page) {
+      if (entry.name && safeFilenamePattern.test(entry.name)) {
+        names.push(entry.name);
+      }
+    }
+
+    if (page.length < pageSize) {
+      break;
+    }
+  }
+
+  return names;
+}
+
+async function cleanupSupabaseImages(portfolio: Portfolio): Promise<void> {
+  const supabase = getSupabaseAdmin();
+  const referenced = referencedFilenames(portfolio);
+  const stored = await listStoredImageNames(supabase);
+  const unused = stored.filter((name) => !referenced.has(name));
+
+  // Supabase Storage removes up to 100 objects per call.
+  for (let index = 0; index < unused.length; index += 100) {
+    const { error } = await supabase.storage
+      .from(storageBucket)
+      .remove(unused.slice(index, index + 100));
+
+    if (error) {
+      throw new Error(
+        `Could not remove unused images from Supabase Storage: ${error.message}`,
+      );
+    }
+  }
+}
+
+/**
+ * Remove uploaded project images that are no longer referenced by the saved
+ * content. Runs after a successful save so replaced, removed, or discarded
+ * uploads do not pile up in storage.
+ */
+export async function cleanupUnusedProjectImages(
+  portfolio: Portfolio,
+): Promise<void> {
+  if (isSupabaseConfigured()) {
+    await cleanupSupabaseImages(portfolio);
+    return;
+  }
+
+  const referenced = referencedFilenames(portfolio);
 
   let entries;
 

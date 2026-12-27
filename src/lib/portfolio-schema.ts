@@ -38,8 +38,10 @@ const socialSchema = z.object({
 });
 
 /**
- * Uploaded project cover images are stored on disk and referenced by their
- * public path. An empty string means "no cover image yet".
+ * Uploaded project cover images live in Supabase Storage and are referenced by
+ * their public URL. Local development without Supabase stores files on disk and
+ * references them by their public path. An empty string means "no cover image
+ * yet".
  */
 const projectImageSchema = z
   .union([
@@ -49,7 +51,7 @@ const projectImageSchema = z
       .trim()
       .max(300)
       .regex(
-        /^\/uploads\/projects\/[a-f0-9-]+\.(?:png|jpe?g|webp|gif|avif)$/,
+        /^(?:\/uploads\/projects\/[a-f0-9-]+\.(?:png|jpe?g|webp|gif|avif)|https:\/\/[a-z0-9-]+\.supabase\.co\/storage\/v1\/object\/public\/project-images\/[a-f0-9-]+\.(?:png|jpe?g|webp|gif|avif))$/,
         "Use an image uploaded from the admin panel.",
       ),
   ])

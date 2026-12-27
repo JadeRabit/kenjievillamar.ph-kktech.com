@@ -60,7 +60,7 @@ export async function uploadProjectImageAction(
     return {
       status: "error",
       message:
-        "The image could not be saved to data/uploads/projects. Check the server logs and try again.",
+        "The image could not be saved. Check the server logs and try again.",
     };
   }
 }
@@ -143,7 +143,7 @@ export async function savePortfolioAction(
     return {
       status: "error",
       message:
-        "The content could not be written to data/portfolio.json. Check the server logs and try again.",
+        "The content could not be saved. Check the server logs and try again.",
     };
   }
 
