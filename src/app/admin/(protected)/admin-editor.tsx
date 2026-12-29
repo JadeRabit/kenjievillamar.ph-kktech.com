@@ -163,6 +163,7 @@ export function AdminEditor({
     initialState,
   );
   const formRef = useRef<HTMLFormElement>(null);
+  const issuesRef = useRef<HTMLDivElement>(null);
   const latestContent = useRef(content);
 
   const activeTab = tabs.find((item) => item.id === tab) ?? tabs[0];
@@ -177,6 +178,10 @@ export function AdminEditor({
     }
 
     setShowIssues(state.status === "error");
+
+    if (state.status === "error") {
+      issuesRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
   }, [state]);
 
   const dirty = useMemo(
@@ -299,9 +304,9 @@ export function AdminEditor({
                 Where it saves
               </p>
               <p className="mt-2 text-[11px] leading-relaxed text-muted-foreground/80">
-                Changes are written to{" "}
+                Changes are saved to{" "}
                 <code className="rounded bg-background/70 px-1 py-0.5 font-mono text-[10px] text-foreground/80">
-                  data/portfolio.json
+                  Supabase
                 </code>{" "}
                 and appear on the public site immediately.
               </p>
@@ -336,6 +341,7 @@ export function AdminEditor({
 
           {showIssues && state.status === "error" ? (
             <div
+              ref={issuesRef}
               role="alert"
               className="mb-5 rounded-2xl border border-red-400/30 bg-red-400/[0.08] p-4"
             >

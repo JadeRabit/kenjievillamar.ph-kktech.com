@@ -125,13 +125,17 @@ export async function savePortfolioAction(
   const result = portfolioSchema.safeParse(parsed);
 
   if (!result.success) {
+    const issues = result.error.issues.slice(0, 10).map((issue) => {
+      const field = issue.path.length > 0 ? issue.path.join(".") : "content";
+      return `${field}: ${issue.message}`;
+    });
+
+    console.warn("Portfolio save rejected by validation:", issues);
+
     return {
       status: "error",
       message: "Some fields need attention before this can be saved.",
-      issues: result.error.issues.slice(0, 10).map((issue) => {
-        const field = issue.path.length > 0 ? issue.path.join(".") : "content";
-        return `${field}: ${issue.message}`;
-      }),
+      issues,
     };
   }
 
